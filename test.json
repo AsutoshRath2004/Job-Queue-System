@@ -1,0 +1,5 @@
+[
+    {"type": "send_email", "payload": {"to": "vip@example.com", "subject": "Urgent"}, "priority": "high"},  
+    {"type": "send_email", "payload": {"to": "user@example.com", "subject": "Hello"}, "priority": "normal"},
+    {"type": "resize_image", "payload": {"filename": "photo.jpg", "size": "800x600"}, "priority": "low"}
+]
